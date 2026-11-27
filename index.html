@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polígrafo | A Ciência da Verdade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">POLÍGRAFO<span>.</span></div>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#funcionamento">Funcionamento</a></li>
+                <li><a href="#teste">Experiência</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="tag">CIÊNCIA • TECNOLOGIA • PSICOLOGIA</p>
+            <h1>A VERDADE<br>PODE SER <span>MEDIDA?</span></h1>
+            <p>
+                Descubra o universo do polígrafo, a tecnologia
+                que registra respostas fisiológicas do corpo humano.
+            </p>
+            <a href="#sobre" class="btn">EXPLORAR</a>
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h2>O que é o polígrafo?</h2>
+        <p>
+            O polígrafo é um instrumento utilizado para registrar
+            diferentes respostas fisiológicas, como respiração,
+            atividade cardiovascular e alterações na condutância
+            da pele. Ele é popularmente conhecido como detector
+            de mentiras, embora não detecte mentiras diretamente.
+        </p>
+    </section>
+
+    <section class="funcionamento" id="funcionamento">
+        <h2>Como funciona?</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Respiração</h3>
+                <p>Registra alterações nos padrões respiratórios.</p>
+            </div>
+
+            <div class="card">
+                <h3>Atividade cardiovascular</h3>
+                <p>Registra alterações relacionadas à circulação.</p>
+            </div>
+
+            <div class="card">
+                <h3>Resposta da pele</h3>
+                <p>Registra mudanças na atividade elétrica da pele.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="teste" id="teste">
+        <h2>Experiência interativa</h2>
+        <p>
+            Responda às perguntas e conheça o funcionamento
+            de uma experiência demonstrativa.
+        </p>
+
+        <div class="quiz-box">
+            <div id="progresso">Pergunta 1 de 10</div>
+
+            <div class="barra">
+                <div id="barra-progresso"></div>
+            </div>
+
+            <h3 id="pergunta">Carregando...</h3>
+
+            <div class="botoes">
+                <button onclick="responder('sim')">SIM</button>
+                <button onclick="responder('nao')">NÃO</button>
+            </div>
+
+            <div id="resultado"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Projeto educacional sobre o polígrafo.</p>
+        <p>O resultado da experiência não representa
+        uma avaliação real de honestidade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
